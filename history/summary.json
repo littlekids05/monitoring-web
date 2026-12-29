@@ -4,17 +4,17 @@
     "url": "https://royalprogress.com/id",
     "icon": "https://icons.duckduckgo.com/ip3/royalprogress.com.ico",
     "slug": "royal-progress-main-web",
-    "status": "up",
+    "status": "down",
     "uptime": "99.02%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "93.49%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "93.48%",
     "uptimeMonth": "97.48%",
     "uptimeYear": "99.02%",
-    "time": 2309,
-    "timeDay": 2528,
-    "timeWeek": 2133,
-    "timeMonth": 1655,
-    "timeYear": 2309,
+    "time": 2294,
+    "timeDay": 1405,
+    "timeWeek": 1979,
+    "timeMonth": 1619,
+    "timeYear": 2294,
     "dailyMinutesDown": {
       "2026-09-07": 302,
       "2026-10-19": 310,
@@ -23,7 +23,8 @@
       "2026-12-17": 150,
       "2026-12-22": 319,
       "2026-12-23": 117,
-      "2026-12-24": 220
+      "2026-12-24": 220,
+      "2026-12-29": 1
     }
   },
   {
@@ -31,17 +32,17 @@
     "url": "https://oncare.royalprogress.com/id",
     "icon": "https://icons.duckduckgo.com/ip3/oncare.royalprogress.com.ico",
     "slug": "royal-progress-oncare",
-    "status": "up",
+    "status": "down",
     "uptime": "97.79%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "93.50%",
     "uptimeMonth": "97.48%",
     "uptimeYear": "97.79%",
-    "time": 1683,
-    "timeDay": 1452,
-    "timeWeek": 1139,
-    "timeMonth": 1308,
-    "timeYear": 1683,
+    "time": 1678,
+    "timeDay": 1174,
+    "timeWeek": 1118,
+    "timeMonth": 1297,
+    "timeYear": 1678,
     "dailyMinutesDown": {
       "2026-09-10": 197,
       "2026-09-09": 37,
@@ -64,7 +65,8 @@
       "2026-12-17": 149,
       "2026-12-22": 318,
       "2026-12-23": 117,
-      "2026-12-24": 220
+      "2026-12-24": 220,
+      "2026-12-29": 0
     }
   },
   {
@@ -72,17 +74,17 @@
     "url": "https://patient.royalprogress.com/id/login",
     "icon": "https://icons.duckduckgo.com/ip3/patient.royalprogress.com.ico",
     "slug": "patient-royal-progress",
-    "status": "up",
+    "status": "down",
     "uptime": "97.83%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "93.51%",
     "uptimeMonth": "97.49%",
     "uptimeYear": "97.83%",
-    "time": 1341,
-    "timeDay": 1179,
-    "timeWeek": 997,
-    "timeMonth": 1079,
-    "timeYear": 1341,
+    "time": 1333,
+    "timeDay": 713,
+    "timeWeek": 935,
+    "timeMonth": 1057,
+    "timeYear": 1333,
     "dailyMinutesDown": {
       "2026-09-07": 301,
       "2026-09-16": 329,
@@ -97,7 +99,8 @@
       "2026-12-17": 149,
       "2026-12-22": 318,
       "2026-12-23": 117,
-      "2026-12-24": 219
+      "2026-12-24": 219,
+      "2026-12-29": 0
     }
   }
 ]
