@@ -4,17 +4,17 @@
     "url": "https://royalprogress.com/id",
     "icon": "https://icons.duckduckgo.com/ip3/royalprogress.com.ico",
     "slug": "royal-progress-main-web",
-    "status": "up",
-    "uptime": "98.49%",
-    "uptimeDay": "63.53%",
-    "uptimeWeek": "90.05%",
+    "status": "down",
+    "uptime": "98.50%",
+    "uptimeDay": "63.48%",
+    "uptimeWeek": "90.04%",
     "uptimeMonth": "95.19%",
-    "uptimeYear": "98.49%",
-    "time": 2286,
-    "timeDay": 2072,
-    "timeWeek": 2153,
-    "timeMonth": 1682,
-    "timeYear": 2286,
+    "uptimeYear": "98.50%",
+    "time": 2272,
+    "timeDay": 1629,
+    "timeWeek": 1998,
+    "timeMonth": 1650,
+    "timeYear": 2272,
     "dailyMinutesDown": {
       "2026-09-07": 302,
       "2026-10-19": 310,
@@ -25,7 +25,8 @@
       "2026-12-23": 117,
       "2026-12-24": 220,
       "2026-12-29": 478,
-      "2027-01-01": 525
+      "2027-01-01": 525,
+      "2027-01-02": 1
     }
   },
   {
@@ -33,17 +34,17 @@
     "url": "https://oncare.royalprogress.com/id",
     "icon": "https://icons.duckduckgo.com/ip3/oncare.royalprogress.com.ico",
     "slug": "royal-progress-oncare",
-    "status": "up",
-    "uptime": "97.29%",
-    "uptimeDay": "63.56%",
-    "uptimeWeek": "90.06%",
-    "uptimeMonth": "95.20%",
-    "uptimeYear": "97.29%",
-    "time": 1656,
-    "timeDay": 1017,
-    "timeWeek": 1215,
-    "timeMonth": 1275,
-    "timeYear": 1656,
+    "status": "down",
+    "uptime": "97.30%",
+    "uptimeDay": "63.53%",
+    "uptimeWeek": "90.05%",
+    "uptimeMonth": "95.19%",
+    "uptimeYear": "97.30%",
+    "time": 1652,
+    "timeDay": 1019,
+    "timeWeek": 1199,
+    "timeMonth": 1270,
+    "timeYear": 1652,
     "dailyMinutesDown": {
       "2026-09-10": 197,
       "2026-09-09": 37,
@@ -68,7 +69,8 @@
       "2026-12-23": 117,
       "2026-12-24": 220,
       "2026-12-29": 477,
-      "2027-01-01": 525
+      "2027-01-01": 525,
+      "2027-01-02": 0
     }
   },
   {
@@ -76,17 +78,17 @@
     "url": "https://patient.royalprogress.com/id/login",
     "icon": "https://icons.duckduckgo.com/ip3/patient.royalprogress.com.ico",
     "slug": "patient-royal-progress",
-    "status": "up",
-    "uptime": "97.34%",
-    "uptimeDay": "63.57%",
+    "status": "down",
+    "uptime": "97.35%",
+    "uptimeDay": "63.56%",
     "uptimeWeek": "90.06%",
     "uptimeMonth": "95.20%",
-    "uptimeYear": "97.34%",
-    "time": 1319,
-    "timeDay": 946,
-    "timeWeek": 972,
-    "timeMonth": 1048,
-    "timeYear": 1319,
+    "uptimeYear": "97.35%",
+    "time": 1316,
+    "timeDay": 956,
+    "timeWeek": 974,
+    "timeMonth": 1047,
+    "timeYear": 1316,
     "dailyMinutesDown": {
       "2026-09-07": 301,
       "2026-09-16": 329,
@@ -103,7 +105,8 @@
       "2026-12-23": 117,
       "2026-12-24": 219,
       "2026-12-29": 477,
-      "2027-01-01": 525
+      "2027-01-01": 525,
+      "2027-01-02": 0
     }
   }
 ]
